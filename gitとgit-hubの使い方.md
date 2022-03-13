@@ -70,4 +70,4 @@ gitはあくまで自分のPC内でのコード管理。git hub(みんなにコ�
 git push [git hubのリポジトリ名] [git hubにcommitしたコードの情報を送信するブランチを指定]
 git push origin main
 ```
-ここで、今送信したgit hubのリポジトリ(LineBot)を見に行きpull request(プルリク)を出してみる。
+ここで、今送信したgit hubのリポジトリ(LineBot)を見に行き[pull request(プルリク)](https://github.com/Level-up-geek/LineBot/wiki/%E3%83%97%E3%83%AB%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88)を出してみる
