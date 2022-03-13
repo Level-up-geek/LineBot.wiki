@@ -4,6 +4,7 @@ Gitがローカルでコードを管理できるもので、Git Hubはリモー�
 ## Gitの使い方
 <img width="950" alt="image" src="https://user-images.githubusercontent.com/82359371/158039633-953e48aa-970f-429e-85b7-df67071b20b2.png">
 Git Hubのリポジトリからコードを取得する場所(フォルダ)を作る(どこで取得してもいいけど)
+
 ```
 mkdir LineBot
 cd LineBot
